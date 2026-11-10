@@ -240,16 +240,12 @@ Compte nécessaire : [Google Play Console](https://play.google.com/console), ave
 
 Le workflow a déjà déposé l'AAB signé sur la piste interne. La suite consiste à promouvoir cette release.
 
-<!-- capture : liste des applications dans la Play Console -->
-
 ### 3.1 Vérifier la release interne
 
 1. Ouvrir la Play Console et sélectionner l'application dont le package est `fr.ign.guichet` pour EspaceCo, ou `fr.ign.naviforest` pour NaviForest.
 2. Aller dans **Test and release > Testing > Internal testing**.
 3. Ouvrir la release la plus récente.
 4. Vérifier que le `versionCode` est celui affiché par `npm run deploy:android`, et que le `versionName` correspond à `versionNumber`.
-
-<!-- capture : piste Internal testing avec la release et son versionCode -->
 
 La piste interne ne constitue pas la publication publique. Les testeurs internes peuvent installer ce build, mais les utilisateurs du Play Store restent sur la release de production précédente tant que la promotion n'est pas acceptée et publiée.
 
@@ -261,7 +257,8 @@ S'il existe déjà une release de production non terminée, un brouillon ou un d
 2. Choisir **Production**.
 3. La console ouvre la préparation de la release de production avec le même AAB. Ne pas utiliser **Upload** : le binaire est déjà dans la bibliothèque.
 
-<!-- capture : menu Promote release vers Production -->
+
+<img width="1400" height="700" alt="Screenshot 2026-11-09 at 14 10 14" src="https://github.com/user-attachments/assets/c2e94e09-1c76-439c-96b6-fd7907bf60fd" />
 
 Si **Promote release** n'est pas proposé, ouvrir **Test and release > Production**, créer la release, puis utiliser **Add from library** et sélectionner le même `versionCode`.
 
@@ -280,6 +277,20 @@ Sur le formulaire de la release :
 7. Enregistrer la release.
    - **Save** place la release dans **Publishing overview**, dans les changements pas encore envoyés en revue.
    - **Start rollout to Production** confirme la release. Ouvrir ensuite **Publishing overview** : si elle figure encore dans les changements pas encore envoyés, l'envoi en revue reste à faire. Si elle figure déjà dans les changements en revue, cette étape est terminée.
+
+<img width="1125" height="600" alt="Screenshot 2026-11-10 at 15 30 41" src="https://github.com/user-attachments/assets/19920f9b-1833-48b7-a9e4-da964a7be008" />
+
+***
+
+<img width="1350" height="600" alt="Screenshot 2026-11-10 at 15 30 44" src="https://github.com/user-attachments/assets/3cb321ba-914b-4d29-bf43-2f7f651cd1be" />
+
+***
+
+<img width="1090" height="600" alt="Screenshot 2026-11-09 at 14 10 58" src="https://github.com/user-attachments/assets/501221e5-5396-4548-b638-c4142f03e730" />
+
+***
+
+<img width="1160" height="600" alt="Screenshot 2026-11-09 at 14 11 09" src="https://github.com/user-attachments/assets/8fe015cc-75fa-4c53-92b4-89be7b96b911" />
 
 <!-- capture : formulaire de release Production, notes de version et bundle -->
 
