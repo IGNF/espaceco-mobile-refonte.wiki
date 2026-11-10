@@ -175,7 +175,6 @@ Sur la page de la version :
 <img width="650" height="350" alt="Screenshot 2026-11-10 at 14 46 50" src="https://github.com/user-attachments/assets/84ddabed-0a8a-4ba5-85cd-8024d90fa4cc" />
 
 
-
 ### 2.4 Renseigner l'accès pour la revue
 
 Les deux applications demandent une connexion. La section **App Review Information** doit permettre au reviewer Apple d'ouvrir l'application.
@@ -202,9 +201,20 @@ Si ces informations sont déjà remplies et toujours valides, les relire avant l
 7. Ouvrir **Draft Submissions**, en bas à droite de l'écran, ou la section **App Review** dans la barre latérale.
 8. Ouvrir la soumission, vérifier qu'elle contient la bonne version et le bon build, puis cliquer sur **Submit for Review**.
 
-<!-- capture : section Build avec le build sélectionné -->
+<img width="1200" height="440" alt="Screenshot 2026-11-10 at 15 19 38" src="https://github.com/user-attachments/assets/13d7827d-51b5-4c04-93c4-d12eee8073f7" />
 
-<!-- capture : brouillon de soumission et bouton Submit for Review -->
+***
+
+<img width="1049" height="500" alt="Screenshot 2026-11-10 at 15 19 43" src="https://github.com/user-attachments/assets/5da2ce4e-3776-4b8e-9dae-110e44c9c061" />
+
+***
+
+<img width="1085" height="600" alt="Screenshot 2026-11-10 at 15 20 01" src="https://github.com/user-attachments/assets/4f05b447-0cf6-414f-827d-58181d031d43" />
+
+***
+
+<img width="1220" height="800" alt="Screenshot 2026-11-09 at 14 08 34" src="https://github.com/user-attachments/assets/296838c8-7851-4580-9e82-6a531ab401a2" />
+
 
 Le statut passe ensuite à **Waiting for Review**, puis à **In Review** quand la revue démarre.
 
