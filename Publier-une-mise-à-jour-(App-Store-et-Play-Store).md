@@ -292,10 +292,6 @@ Sur le formulaire de la release :
 
 <img width="1160" height="600" alt="Screenshot 2026-11-09 at 14 11 09" src="https://github.com/user-attachments/assets/8fe015cc-75fa-4c53-92b4-89be7b96b911" />
 
-<!-- capture : formulaire de release Production, notes de version et bundle -->
-
-<!-- capture : récapitulatif de la release avant enregistrement -->
-
 ### 3.4 Envoyer les changements en revue
 
 1. Ouvrir **Publishing overview**.
@@ -303,7 +299,7 @@ Sur le formulaire de la release :
 3. Laisser de côté, avec **Save for later**, les autres changements qui ne doivent pas partir dans la même revue.
 4. Cliquer sur **Send for review**.
 
-<!-- capture : Publishing overview, changement de release production pas encore envoyé -->
+<img width="1057" height="600" alt="Screenshot 2026-11-09 at 14 12 46" src="https://github.com/user-attachments/assets/33e9d493-7b81-4477-aa99-279f3b832f9e" />
 
 Si le bouton reste inactif, ouvrir le tableau de bord de l'application. La console y liste les déclarations manquantes, par exemple le contenu de l'application, la sécurité des données ou l'accès à l'application. Pour une mise à jour, ces déclarations existent déjà : les revoir si la version ajoute une autorisation, change la connexion, ou modifie les données manipulées. L'application utilise notamment la géolocalisation, l'appareil photo et le Bluetooth. Une déclaration qui ne correspond plus au binaire bloque ou fait échouer la revue.
 
@@ -315,8 +311,6 @@ Sur **Publishing overview**, regarder l'état de **Managed publishing**.
 
 - S'il est désactivé, Google publie la release dès l'acceptation, au pourcentage choisi.
 - S'il est activé, la release acceptée reste dans **Ready to publish**. Cliquer sur **Publish changes** au moment voulu. Tant que ce bouton n'est pas utilisé, les utilisateurs ne reçoivent pas la mise à jour.
-
-<!-- capture : Publishing overview, Managed publishing et changements prêts à publier -->
 
 Après publication, la page **Test and release > Production** montre la release active et, en cas de déploiement progressif, le pourcentage en cours. On peut augmenter ce pourcentage ou interrompre le déploiement avec **Halt rollout** si la version en ligne pose problème.
 
